@@ -4,7 +4,7 @@ A minimal Chrome theme in a warm, golden palette, by Miguel Euraque.
 
 A warm golden-yellow frame, a near-white toolbar and new tab page, and a cool gray text. The color is the bright gold of nance juice, sunny and a little tart.
 
-![Minimalist Nance Juice Theme Preview](images/preview.png)
+![Minimalist Nance Juice Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
